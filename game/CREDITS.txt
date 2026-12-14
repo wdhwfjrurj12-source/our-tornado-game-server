@@ -1,0 +1,7 @@
+OUR TORNADO GAME - VERSION 2
+Game code, shaders, vehicles and all 3D shapes in this pack were built in code by Muse (Meta) on 2026-12-13.
+No downloaded 3D models, textures or sounds are in this pack.
+The three vehicles are hand-built look-alikes inspired by real storm chasing vehicles
+(Reed Timmer's Dominator, Sean Casey's TIV 1 and TIV 2). They are not copies of anyone's 3D model
+and are not endorsed by the owners of those vehicles.
+Engine: Godot 4.3 (MIT licence).
